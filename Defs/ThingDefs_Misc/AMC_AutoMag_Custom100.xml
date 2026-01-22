@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="CGF1_MWP_Pistol_HandCannon_T1">
+		<defName>CGF1_MWP_AMC_AutoMag_Custom100_</defName>
+		<label>AMC AutoMag Custom 100</label>
+		<description>Caliber: .41 JMP. 7-round detachable mag. Semi-Automatic.
+		
+A high caliber semi-automatic pistol designed by Harry Sanford and Max Gera in the 1960s. Produced by the Auto Mag Corporation (and several other different company rebrands, including High Standard and Arcadia Machine &amp; Tool) from 1971 to 1982, the AutoMag was created to give the power of magnum-caliber revolvers in a semi-automatic design. Though the guns were popular with their owners, they were extremely expensive to construct and underpriced on the market, resulting in the bankruptcy of the company.\n\nThis pistol is chambered in the .41 AMP cartridge, the third most common (and most obscure) type offered in the production series - a rimless, trimmed .308 Winchester cartridge (like the .44 AMP) but necked down to accept a .41 Magnum bullet. These "Custom 100" pistols were made in a very limited run.</description>
+		<graphicData>
+			<texPath>CGF1/Gun/AMC_AutoMag_Custom100</texPath>
+			<drawSize>0.95</drawSize>
+		</graphicData>
+		<uiIconScale>1.4</uiIconScale>
+		<recipeMaker>
+			<recipeUsers>
+				<li>CGF1_MWP_Building_Gunsmith</li>
+			</recipeUsers>
+			<researchPrerequisite>CGF1_MWP_Research_T9_SpaceAgeFirearms</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>5</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<costList>
+			<Steel>45</Steel>
+			<ComponentIndustrial>3</ComponentIndustrial>
+		</costList>
+		<statBases>
+			<WorkToMake>7000</WorkToMake>
+			<Mass>1.9</Mass>
+			<AccuracyTouch>0.75</AccuracyTouch>
+			<AccuracyShort>0.75</AccuracyShort>
+			<AccuracyMedium>0.50</AccuracyMedium>
+			<AccuracyLong>0.40</AccuracyLong>
+			<RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+		</statBases>
+		<weaponTags>
+			<li>CGF1_Pistol_Civilian</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<tradeTags>
+			<li>CGF1_GunsGalore_Magnum</li>
+			<li>CGF1_GunsGalore_Magnum_Pistol</li>
+		</tradeTags>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>CGF1_MWP_Bullet_41JMP_Pistol</defaultProjectile>
+				<warmupTime>0.6</warmupTime>
+				<range>29.9</range>
+				<soundCast>CGF1_MWP_SFX_Pistol_Heavy1</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>grip</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="issaczhuang.muzzleflash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(1.1,1.1)</drawSize>
+				<offsets>
+					<li>(0.25,0.15)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+		<generateCommonality>0.0125</generateCommonality> <!-- Rare -->
+		<thingSetMakerTags>
+			<li>CGF1_GunsGalore_RewardAncient_Prototype</li>
+		</thingSetMakerTags>
+	</ThingDef>
+</Defs>
